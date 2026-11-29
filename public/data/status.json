@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-29T10:32:57.119Z",
+  "atualizado_em": "2026-11-29T10:43:05.912Z",
   "nivel_jbs": {
     "nivel": "normalidade",
     "desde": "2026-11-29T09:21:36.225000+00:00",
@@ -8,7 +8,7 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-11-29T10:32:57.119Z",
+    "avaliado_em": "2026-11-29T10:43:05.912Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-11-25T22:32:38-03:00",
@@ -9441,42 +9441,37 @@
       "longitude": null,
       "chuva_10_min_mm": 0.508,
       "chuva_mm_h": null,
-      "chuva_1_h_mm": 1.778,
+      "chuva_1_h_mm": 2.286,
       "chuva_6_h_mm": null,
-      "chuva_12_h_mm": 2.286,
-      "chuva_24_h_mm": 3.048,
-      "chuva_48_h_mm": 5.08,
+      "chuva_12_h_mm": 2.794,
+      "chuva_24_h_mm": 3.556,
+      "chuva_48_h_mm": 5.588,
       "qualidade": "atualizado",
-      "medido_em": "2026-11-29T10:20:00+00:00",
+      "medido_em": "2026-11-29T10:30:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-29T10:20:00+00:00"
+          "medido_em": "2026-11-29T10:30:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-29T10:20:00+00:00"
+          "medido_em": "2026-11-29T10:30:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-29T10:20:00+00:00"
+          "medido_em": "2026-11-29T10:30:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-29T10:20:00+00:00"
+          "medido_em": "2026-11-29T10:30:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-29T10:20:00+00:00"
+          "medido_em": "2026-11-29T10:30:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-11-28T22:25:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-11-28T22:35:00+00:00",
           "chuva_mm": 0,
@@ -9794,6 +9789,11 @@
         },
         {
           "medido_em": "2026-11-29T10:20:00+00:00",
+          "chuva_mm": 0.508,
+          "qualidade": null
+        },
+        {
+          "medido_em": "2026-11-29T10:30:00+00:00",
           "chuva_mm": 0.508,
           "qualidade": null
         }
@@ -10346,7 +10346,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-11-29T10:32:56.901Z",
+    "coletado_em": "2026-11-29T10:43:05.740Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -10459,7 +10459,7 @@
   "blumenau": {
     "nivel_m": 2.52,
     "medido_em": "2026-11-29T07:00:00-03:00",
-    "coletado_em": "2026-11-29T10:32:55.028Z",
+    "coletado_em": "2026-11-29T10:43:03.860Z",
     "classificacao_original": "Normalidade",
     "nivel": "normalidade",
     "tendencia": "subindo",
@@ -10487,7 +10487,7 @@
       "qualidade": null,
       "atualizado_em": "2026-11-28T09:12:34-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-29T10:32:55.043Z",
+      "coletado_em": "2026-11-29T10:43:03.880Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10496,7 +10496,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-11-29T10:32:55.043Z",
+          "coletado_em": "2026-11-29T10:43:03.880Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10509,14 +10509,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-29T10:32:55.065Z",
+      "coletado_em": "2026-11-29T10:43:03.902Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-11-29T10:32:55.065Z",
+          "coletado_em": "2026-11-29T10:43:03.902Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10529,7 +10529,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-29T10:32:55.066Z",
+      "coletado_em": "2026-11-29T10:43:03.903Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10538,7 +10538,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-11-29T10:32:55.066Z",
+          "coletado_em": "2026-11-29T10:43:03.903Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10551,7 +10551,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-29T10:32:55.066Z",
+      "coletado_em": "2026-11-29T10:43:03.904Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10560,7 +10560,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-11-29T10:32:55.066Z",
+          "coletado_em": "2026-11-29T10:43:03.904Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10573,14 +10573,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-29T10:32:55.067Z",
+      "coletado_em": "2026-11-29T10:43:03.905Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-11-29T10:32:55.067Z",
+          "coletado_em": "2026-11-29T10:43:03.905Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10593,7 +10593,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-29T10:32:55.068Z",
+      "coletado_em": "2026-11-29T10:43:03.906Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10603,14 +10603,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-11-29T10:32:55.068Z",
+          "coletado_em": "2026-11-29T10:43:03.906Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-11-29T10:32:56.901Z",
+          "coletado_em": "2026-11-29T10:43:05.740Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
