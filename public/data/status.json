@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-11-30T19:32:47.900Z",
+  "atualizado_em": "2026-11-30T19:43:08.069Z",
   "nivel_jbs": {
     "nivel": "normalidade",
     "desde": "2026-11-30T15:52:00.403000+00:00",
@@ -8,12 +8,12 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-11-30T19:32:47.900Z",
+    "avaliado_em": "2026-11-30T19:43:08.069Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-11-25T22:32:38-03:00",
-      "stale": true,
-      "motivo": "Situação oficial ausente, inválida, atrasada ou anterior à última conhecida.",
+      "stale": false,
+      "motivo": null,
       "ultima_valida": {
         "flag": "Normalidade",
         "conteudo": "A disponibilidade de umidade, devido à circulação marítima, favorece a ocorrência de pancadas isoladas de chuva, principalmente entre as tardes e noites. Fique atento aos avisos!\r\nEmergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali.",
@@ -299,7 +299,12 @@
       }
     }
   },
-  "situacao_oficial": null,
+  "situacao_oficial": {
+    "flag": "Normalidade",
+    "conteudo": "A disponibilidade de umidade, devido à circulação marítima, favorece a ocorrência de pancadas isoladas de chuva, principalmente entre as tardes e noites. Fique atento aos avisos!\r\nEmergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali.",
+    "atualizado_em": "2026-11-30T14:33:12-03:00",
+    "qualidade": null
+  },
   "alertas_oficiais": null,
   "rios": {
     "DC01": {
@@ -9382,36 +9387,31 @@
       "chuva_24_h_mm": 36.068,
       "chuva_48_h_mm": 40.894,
       "qualidade": "atualizado",
-      "medido_em": "2026-11-30T19:20:00+00:00",
+      "medido_em": "2026-11-30T19:30:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-30T19:20:00+00:00"
+          "medido_em": "2026-11-30T19:30:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-30T19:20:00+00:00"
+          "medido_em": "2026-11-30T19:30:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-30T19:20:00+00:00"
+          "medido_em": "2026-11-30T19:30:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-30T19:20:00+00:00"
+          "medido_em": "2026-11-30T19:30:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-11-30T19:20:00+00:00"
+          "medido_em": "2026-11-30T19:30:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-11-30T07:25:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-11-30T07:35:00+00:00",
           "chuva_mm": 0,
@@ -9726,6 +9726,11 @@
           "medido_em": "2026-11-30T19:20:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-11-30T19:30:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     }
@@ -9779,26 +9784,16 @@
     "barragemOeste": {
       "nome": "Barragem Taió",
       "fonte": "Barragens MKS",
-      "ocupacao_percentual": 13.72,
-      "montante_m": 11.49,
+      "ocupacao_percentual": 13.34,
+      "montante_m": 11.41,
       "ultima_variacao_m": -0.08,
       "comportas_abertas": 7,
       "comportas_fechadas": 0,
       "extravasor_m": 0,
       "qualidade": "atrasado",
-      "medido_em": "2026-11-30T18:00:00+00:00",
+      "medido_em": "2026-11-30T19:00:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie": [
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 13.13,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-11-29T18:00:00+00:00",
-          "qualidade": null
-        },
         {
           "ocupacao_percentual": null,
           "montante_m": 13.07,
@@ -10038,6 +10033,16 @@
           "extravasor_m": null,
           "medido_em": "2026-11-30T18:00:00+00:00",
           "qualidade": null
+        },
+        {
+          "ocupacao_percentual": null,
+          "montante_m": 11.41,
+          "ultima_variacao_m": null,
+          "comportas_abertas": null,
+          "comportas_fechadas": null,
+          "extravasor_m": null,
+          "medido_em": "2026-11-30T19:00:00+00:00",
+          "qualidade": null
         }
       ]
     },
@@ -10096,7 +10101,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-11-30T19:32:47.738Z",
+    "coletado_em": "2026-11-30T19:43:07.790Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -10209,7 +10214,7 @@
   "blumenau": {
     "nivel_m": 2.83,
     "medido_em": "2026-11-30T16:00:00-03:00",
-    "coletado_em": "2026-11-30T19:32:45.370Z",
+    "coletado_em": "2026-11-30T19:43:06.328Z",
     "classificacao_original": "Normalidade",
     "nivel": "normalidade",
     "tendencia": "subindo",
@@ -10220,56 +10225,56 @@
   "qualidade_monitoramento": {
     "estado": "parcialmente_degradado",
     "problemas": [
-      "situacao_atual: https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual: HTTP 429 Too Many Requests",
-      "alertas_ativo: https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo: HTTP 429 Too Many Requests",
+      "situacao_atual: Situação oficial não informa qualidade ou validade temporal.",
       "rios: Séries sem qualidade explícita mantêm qualidade null; validade não inferida.",
       "chuvas: Campos de chuva ausentes ficam null; acumulados e séries não são recalculados.",
       "barragens/Barragem Ituporanga: qualidade atrasado.",
       "barragens/Barragem Taió: qualidade atrasado.",
       "barragens/Barragem José Boiteux: qualidade atrasado.",
       "epagri: Produto municipal JSON oficial não identifica modelo nem timestamp de emissão; campos mantidos null.",
-      "epagri: UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC.",
-      "Situação oficial: Situação oficial ausente, inválida, atrasada ou anterior à última conhecida."
+      "epagri: UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC."
     ]
   },
   "fontes": {
     "situacao_atual": {
       "nome": "Defesa Civil de Itajaí",
       "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-      "qualidade": "indisponivel",
-      "atualizado_em": null,
+      "qualidade": null,
+      "atualizado_em": "2026-11-30T14:33:12-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-30T19:32:45.384Z",
-      "resultado": "falha",
-      "motivo": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual: HTTP 429 Too Many Requests",
-      "avisos": [],
+      "coletado_em": "2026-11-30T19:43:06.340Z",
+      "resultado": "sucesso",
+      "motivo": null,
+      "avisos": [
+        "Situação oficial não informa qualidade ou validade temporal."
+      ],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-11-30T19:32:45.384Z",
-          "http_status": 429,
-          "erro": "HTTP 429 Too Many Requests",
-          "resposta_erro": "{\"message\":\"Limite de requisi\\u00e7\\u00f5es atingido. Aguarde antes de tentar novamente.\"}"
+          "coletado_em": "2026-11-30T19:43:06.340Z",
+          "http_status": 200,
+          "erro": null,
+          "resposta_erro": null
         }
       ]
     },
     "alertas_ativo": {
       "nome": "Defesa Civil de Itajaí",
       "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-      "qualidade": "indisponivel",
+      "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-30T19:32:45.402Z",
-      "resultado": "falha",
-      "motivo": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo: HTTP 429 Too Many Requests",
+      "coletado_em": "2026-11-30T19:43:06.357Z",
+      "resultado": "sucesso",
+      "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-11-30T19:32:45.402Z",
-          "http_status": 429,
-          "erro": "HTTP 429 Too Many Requests",
-          "resposta_erro": "{\"message\":\"Limite de requisi\\u00e7\\u00f5es atingido. Aguarde antes de tentar novamente.\"}"
+          "coletado_em": "2026-11-30T19:43:06.357Z",
+          "http_status": 200,
+          "erro": null,
+          "resposta_erro": null
         }
       ]
     },
@@ -10279,7 +10284,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-30T19:32:45.403Z",
+      "coletado_em": "2026-11-30T19:43:06.358Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10288,7 +10293,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-11-30T19:32:45.403Z",
+          "coletado_em": "2026-11-30T19:43:06.358Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10301,7 +10306,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-30T19:32:45.404Z",
+      "coletado_em": "2026-11-30T19:43:06.359Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10310,7 +10315,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-11-30T19:32:45.404Z",
+          "coletado_em": "2026-11-30T19:43:06.359Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10323,14 +10328,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-30T19:32:45.405Z",
+      "coletado_em": "2026-11-30T19:43:06.360Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-11-30T19:32:45.405Z",
+          "coletado_em": "2026-11-30T19:43:06.360Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10343,7 +10348,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-11-30T19:32:45.406Z",
+      "coletado_em": "2026-11-30T19:43:06.360Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10353,14 +10358,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-11-30T19:32:45.406Z",
+          "coletado_em": "2026-11-30T19:43:06.360Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-11-30T19:32:47.738Z",
+          "coletado_em": "2026-11-30T19:43:07.790Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
