@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-03T09:52:58.631Z",
+  "atualizado_em": "2026-12-03T10:03:09.438Z",
   "nivel_jbs": {
     "nivel": "normalidade",
     "desde": "2026-12-03T06:13:21-03:00",
@@ -8,7 +8,7 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-12-03T09:52:58.631Z",
+    "avaliado_em": "2026-12-03T10:03:09.438Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-12-03T06:13:21-03:00",
@@ -9357,36 +9357,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 11.176,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-03T09:40:00+00:00",
+      "medido_em": "2026-12-03T09:50:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-03T09:40:00+00:00"
+          "medido_em": "2026-12-03T09:50:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-03T09:40:00+00:00"
+          "medido_em": "2026-12-03T09:50:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-03T09:40:00+00:00"
+          "medido_em": "2026-12-03T09:50:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-03T09:40:00+00:00"
+          "medido_em": "2026-12-03T09:50:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-03T09:40:00+00:00"
+          "medido_em": "2026-12-03T09:50:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-02T21:45:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-02T21:55:00+00:00",
           "chuva_mm": 0,
@@ -9711,6 +9706,11 @@
           "medido_em": "2026-12-03T09:40:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-03T09:50:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     }
@@ -9720,25 +9720,15 @@
       "nome": "Barragem Ituporanga",
       "fonte": "Barragens MKS",
       "ocupacao_percentual": 0,
-      "montante_m": 5,
-      "ultima_variacao_m": -3,
-      "comportas_abertas": 2,
-      "comportas_fechadas": 3,
+      "montante_m": 6,
+      "ultima_variacao_m": 1,
+      "comportas_abertas": 1,
+      "comportas_fechadas": 4,
       "extravasor_m": 0,
-      "qualidade": "atrasado",
-      "medido_em": "2026-12-02T20:00:00+00:00",
+      "qualidade": "atualizado",
+      "medido_em": "2026-12-03T10:00:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie": [
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 6.8,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-01T20:00:00+00:00",
-          "qualidade": null
-        },
         {
           "ocupacao_percentual": null,
           "montante_m": 6,
@@ -9768,92 +9758,32 @@
           "extravasor_m": null,
           "medido_em": "2026-12-02T20:00:00+00:00",
           "qualidade": null
+        },
+        {
+          "ocupacao_percentual": null,
+          "montante_m": 6,
+          "ultima_variacao_m": null,
+          "comportas_abertas": null,
+          "comportas_fechadas": null,
+          "extravasor_m": null,
+          "medido_em": "2026-12-03T10:00:00+00:00",
+          "qualidade": null
         }
       ]
     },
     "barragemOeste": {
       "nome": "Barragem Taió",
       "fonte": "Barragens MKS",
-      "ocupacao_percentual": 1.12,
-      "montante_m": 6.3,
-      "ultima_variacao_m": -0.2,
+      "ocupacao_percentual": 0.3,
+      "montante_m": 4.5,
+      "ultima_variacao_m": -1.8,
       "comportas_abertas": 7,
       "comportas_fechadas": 0,
       "extravasor_m": 0,
-      "qualidade": "atrasado",
-      "medido_em": "2026-12-02T20:00:00+00:00",
+      "qualidade": "atualizado",
+      "medido_em": "2026-12-03T10:00:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie": [
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 9.2,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-01T20:00:00+00:00",
-          "qualidade": null
-        },
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 9.04,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-01T21:00:00+00:00",
-          "qualidade": null
-        },
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 8.9,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-01T22:00:00+00:00",
-          "qualidade": null
-        },
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 8.74,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-01T23:00:00+00:00",
-          "qualidade": null
-        },
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 8.56,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-02T00:00:00+00:00",
-          "qualidade": null
-        },
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 8.37,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-02T01:00:00+00:00",
-          "qualidade": null
-        },
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 8.18,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-02T02:00:00+00:00",
-          "qualidade": null
-        },
         {
           "ocupacao_percentual": null,
           "montante_m": 6.5,
@@ -9873,32 +9803,32 @@
           "extravasor_m": null,
           "medido_em": "2026-12-02T20:00:00+00:00",
           "qualidade": null
+        },
+        {
+          "ocupacao_percentual": null,
+          "montante_m": 4.5,
+          "ultima_variacao_m": null,
+          "comportas_abertas": null,
+          "comportas_fechadas": null,
+          "extravasor_m": null,
+          "medido_em": "2026-12-03T10:00:00+00:00",
+          "qualidade": null
         }
       ]
     },
     "barragemNorte": {
       "nome": "Barragem José Boiteux",
       "fonte": "Barragens MKS",
-      "ocupacao_percentual": 4.23,
-      "montante_m": 10.15,
-      "ultima_variacao_m": -0.25,
+      "ocupacao_percentual": 4.03,
+      "montante_m": 9.95,
+      "ultima_variacao_m": -0.2,
       "comportas_abertas": null,
       "comportas_fechadas": null,
       "extravasor_m": 0,
-      "qualidade": "atrasado",
-      "medido_em": "2026-12-02T20:00:00+00:00",
+      "qualidade": "atualizado",
+      "medido_em": "2026-12-03T10:00:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie": [
-        {
-          "ocupacao_percentual": null,
-          "montante_m": 11.7,
-          "ultima_variacao_m": null,
-          "comportas_abertas": null,
-          "comportas_fechadas": null,
-          "extravasor_m": null,
-          "medido_em": "2026-12-01T20:00:00+00:00",
-          "qualidade": null
-        },
         {
           "ocupacao_percentual": null,
           "montante_m": 10.4,
@@ -9918,6 +9848,16 @@
           "extravasor_m": null,
           "medido_em": "2026-12-02T20:00:00+00:00",
           "qualidade": null
+        },
+        {
+          "ocupacao_percentual": null,
+          "montante_m": 9.95,
+          "ultima_variacao_m": null,
+          "comportas_abertas": null,
+          "comportas_fechadas": null,
+          "extravasor_m": null,
+          "medido_em": "2026-12-03T10:00:00+00:00",
+          "qualidade": null
         }
       ]
     }
@@ -9931,7 +9871,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-12-03T09:52:58.478Z",
+    "coletado_em": "2026-12-03T10:03:09.295Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -10023,7 +9963,7 @@
   "blumenau": {
     "nivel_m": 2.35,
     "medido_em": "2026-12-03T06:00:00-03:00",
-    "coletado_em": "2026-12-03T09:52:57.296Z",
+    "coletado_em": "2026-12-03T10:03:07.631Z",
     "classificacao_original": "Normalidade",
     "nivel": "normalidade",
     "tendencia": "descendo",
@@ -10037,9 +9977,6 @@
       "situacao_atual: Situação oficial não informa qualidade ou validade temporal.",
       "rios: Séries sem qualidade explícita mantêm qualidade null; validade não inferida.",
       "chuvas: Campos de chuva ausentes ficam null; acumulados e séries não são recalculados.",
-      "barragens/Barragem Ituporanga: qualidade atrasado.",
-      "barragens/Barragem Taió: qualidade atrasado.",
-      "barragens/Barragem José Boiteux: qualidade atrasado.",
       "epagri: Produto municipal JSON oficial não identifica modelo nem timestamp de emissão; campos mantidos null.",
       "epagri: UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC."
     ]
@@ -10051,7 +9988,7 @@
       "qualidade": null,
       "atualizado_em": "2026-12-03T06:13:21-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-03T09:52:57.312Z",
+      "coletado_em": "2026-12-03T10:03:07.656Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10060,7 +9997,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-12-03T09:52:57.312Z",
+          "coletado_em": "2026-12-03T10:03:07.656Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10073,14 +10010,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-03T09:52:57.329Z",
+      "coletado_em": "2026-12-03T10:03:07.685Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-12-03T09:52:57.329Z",
+          "coletado_em": "2026-12-03T10:03:07.685Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10093,7 +10030,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-03T09:52:57.330Z",
+      "coletado_em": "2026-12-03T10:03:07.687Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10102,7 +10039,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-12-03T09:52:57.330Z",
+          "coletado_em": "2026-12-03T10:03:07.687Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10115,7 +10052,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-03T09:52:57.331Z",
+      "coletado_em": "2026-12-03T10:03:07.688Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10124,7 +10061,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-12-03T09:52:57.331Z",
+          "coletado_em": "2026-12-03T10:03:07.688Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10134,17 +10071,17 @@
     "barragens": {
       "nome": "Defesa Civil de Itajaí",
       "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-      "qualidade": "atrasado",
+      "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-03T09:52:57.332Z",
+      "coletado_em": "2026-12-03T10:03:07.689Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-12-03T09:52:57.332Z",
+          "coletado_em": "2026-12-03T10:03:07.689Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10157,7 +10094,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-03T09:52:57.333Z",
+      "coletado_em": "2026-12-03T10:03:07.690Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10167,14 +10104,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-12-03T09:52:57.333Z",
+          "coletado_em": "2026-12-03T10:03:07.690Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-12-03T09:52:58.478Z",
+          "coletado_em": "2026-12-03T10:03:09.295Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
