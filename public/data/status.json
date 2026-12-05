@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-05T09:32:58.780Z",
+  "atualizado_em": "2026-12-05T09:43:07.608Z",
   "nivel_jbs": {
     "nivel": "normalidade",
     "desde": "2026-12-05T04:21:35.234000+00:00",
@@ -8,7 +8,7 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-12-05T09:32:58.780Z",
+    "avaliado_em": "2026-12-05T09:43:07.608Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-12-03T06:13:21-03:00",
@@ -9449,44 +9449,39 @@
       "nome": "Estação Meteorológica (UNIVALI)",
       "latitude": null,
       "longitude": null,
-      "chuva_10_min_mm": 0,
+      "chuva_10_min_mm": 0.254,
       "chuva_mm_h": null,
-      "chuva_1_h_mm": 0,
+      "chuva_1_h_mm": 0.254,
       "chuva_6_h_mm": null,
-      "chuva_12_h_mm": 1.016,
-      "chuva_24_h_mm": 1.016,
-      "chuva_48_h_mm": 1.016,
+      "chuva_12_h_mm": 1.27,
+      "chuva_24_h_mm": 1.27,
+      "chuva_48_h_mm": 1.27,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-05T09:20:00+00:00",
+      "medido_em": "2026-12-05T09:30:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-05T09:20:00+00:00"
+          "medido_em": "2026-12-05T09:30:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-05T09:20:00+00:00"
+          "medido_em": "2026-12-05T09:30:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-05T09:20:00+00:00"
+          "medido_em": "2026-12-05T09:30:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-05T09:20:00+00:00"
+          "medido_em": "2026-12-05T09:30:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-05T09:20:00+00:00"
+          "medido_em": "2026-12-05T09:30:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-04T21:25:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-04T21:35:00+00:00",
           "chuva_mm": 0,
@@ -9811,6 +9806,11 @@
           "medido_em": "2026-12-05T09:20:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-05T09:30:00+00:00",
+          "chuva_mm": 0.254,
+          "qualidade": null
         }
       ]
     }
@@ -9961,7 +9961,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-12-05T09:32:58.565Z",
+    "coletado_em": "2026-12-05T09:43:07.400Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -9972,11 +9972,11 @@
         "temperatura_min_c": 18,
         "temperatura_max_c": 22,
         "probabilidade_precipitacao_percentual": null,
-        "precipitacao_mm": 1.1,
+        "precipitacao_mm": 4.4,
         "vento": {
-          "direcao": "NE/WNW",
+          "direcao": "NE/W",
           "velocidade_media_kmh": 4,
-          "rajada_kmh": 19
+          "rajada_kmh": 24
         },
         "umidade": {
           "relativa_percentual": null,
@@ -9991,11 +9991,11 @@
         "condicao": "Nebulosidade variável e chuva isolada",
         "descricao": "Nebulosidade variável e chuva isolada",
         "temperatura_min_c": 19,
-        "temperatura_max_c": 23,
+        "temperatura_max_c": 22,
         "probabilidade_precipitacao_percentual": null,
-        "precipitacao_mm": 22.5,
+        "precipitacao_mm": 23.6,
         "vento": {
-          "direcao": "NE/NW",
+          "direcao": "ENE/NW",
           "velocidade_media_kmh": 6,
           "rajada_kmh": 30
         },
@@ -10012,13 +10012,13 @@
         "condicao": "Sol com muitas nuvens",
         "descricao": "Sol com muitas nuvens",
         "temperatura_min_c": 19,
-        "temperatura_max_c": 28,
+        "temperatura_max_c": 29,
         "probabilidade_precipitacao_percentual": null,
         "precipitacao_mm": 0,
         "vento": {
-          "direcao": "W/NW",
-          "velocidade_media_kmh": 5,
-          "rajada_kmh": 37
+          "direcao": "W/NNW",
+          "velocidade_media_kmh": 7,
+          "rajada_kmh": 38
         },
         "umidade": {
           "relativa_percentual": null,
@@ -10030,16 +10030,37 @@
       {
         "data": "2026-12-08",
         "periodo": null,
-        "condicao": "Sol com algumas nuvens",
-        "descricao": "Sol com algumas nuvens",
-        "temperatura_min_c": 19,
+        "condicao": "Nebulosidade variável e chuva isolada",
+        "descricao": "Nebulosidade variável e chuva isolada",
+        "temperatura_min_c": 18,
         "temperatura_max_c": 29,
         "probabilidade_precipitacao_percentual": null,
-        "precipitacao_mm": 2.6,
+        "precipitacao_mm": 1.2,
         "vento": {
-          "direcao": "E/NNW",
+          "direcao": "ENE/N",
           "velocidade_media_kmh": 6,
-          "rajada_kmh": 23
+          "rajada_kmh": 17
+        },
+        "umidade": {
+          "relativa_percentual": null,
+          "minima_percentual": null,
+          "maxima_percentual": null
+        },
+        "fenomenos": []
+      },
+      {
+        "data": "2026-12-09",
+        "periodo": null,
+        "condicao": "Encoberto com chuva",
+        "descricao": "Encoberto com chuva",
+        "temperatura_min_c": 20,
+        "temperatura_max_c": 21,
+        "probabilidade_precipitacao_percentual": null,
+        "precipitacao_mm": 22,
+        "vento": {
+          "direcao": "ESE/S",
+          "velocidade_media_kmh": 4,
+          "rajada_kmh": 27
         },
         "umidade": {
           "relativa_percentual": null,
@@ -10053,7 +10074,7 @@
   "blumenau": {
     "nivel_m": 1.72,
     "medido_em": "2026-12-05T06:00:00-03:00",
-    "coletado_em": "2026-12-05T09:32:56.645Z",
+    "coletado_em": "2026-12-05T09:43:03.990Z",
     "classificacao_original": "Normalidade",
     "nivel": "normalidade",
     "tendencia": "descendo",
@@ -10081,7 +10102,7 @@
       "qualidade": null,
       "atualizado_em": "2026-12-03T06:13:21-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-05T09:32:56.663Z",
+      "coletado_em": "2026-12-05T09:43:04.010Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10090,7 +10111,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-12-05T09:32:56.663Z",
+          "coletado_em": "2026-12-05T09:43:04.010Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10103,14 +10124,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-05T09:32:56.680Z",
+      "coletado_em": "2026-12-05T09:43:04.036Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-12-05T09:32:56.680Z",
+          "coletado_em": "2026-12-05T09:43:04.036Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10123,7 +10144,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-05T09:32:56.680Z",
+      "coletado_em": "2026-12-05T09:43:04.037Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10132,7 +10153,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-12-05T09:32:56.680Z",
+          "coletado_em": "2026-12-05T09:43:04.037Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10145,7 +10166,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-05T09:32:56.681Z",
+      "coletado_em": "2026-12-05T09:43:04.038Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10154,7 +10175,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-12-05T09:32:56.681Z",
+          "coletado_em": "2026-12-05T09:43:04.038Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10167,14 +10188,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-05T09:32:56.682Z",
+      "coletado_em": "2026-12-05T09:43:04.039Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-12-05T09:32:56.682Z",
+          "coletado_em": "2026-12-05T09:43:04.039Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10187,7 +10208,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-05T09:32:56.683Z",
+      "coletado_em": "2026-12-05T09:43:04.040Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10197,14 +10218,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-12-05T09:32:56.683Z",
+          "coletado_em": "2026-12-05T09:43:04.040Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-12-05T09:32:58.565Z",
+          "coletado_em": "2026-12-05T09:43:07.400Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
