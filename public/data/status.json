@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T14:23:13.028Z",
+  "atualizado_em": "2026-12-09T14:32:57.362Z",
   "nivel_jbs": {
     "nivel": "normalidade",
     "desde": "2026-12-09T07:31:35.860000+00:00",
@@ -8,7 +8,7 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-12-09T14:23:13.028Z",
+    "avaliado_em": "2026-12-09T14:32:57.362Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-12-03T06:13:21-03:00",
@@ -9377,36 +9377,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-09T14:10:00+00:00",
+      "medido_em": "2026-12-09T14:25:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-09T14:10:00+00:00"
+          "medido_em": "2026-12-09T14:25:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-09T14:10:00+00:00"
+          "medido_em": "2026-12-09T14:25:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-09T14:10:00+00:00"
+          "medido_em": "2026-12-09T14:25:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-09T14:10:00+00:00"
+          "medido_em": "2026-12-09T14:25:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-09T14:10:00+00:00"
+          "medido_em": "2026-12-09T14:25:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-09T02:15:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-09T02:25:00+00:00",
           "chuva_mm": 0,
@@ -9731,6 +9726,11 @@
           "medido_em": "2026-12-09T14:10:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-09T14:25:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     }
@@ -9875,20 +9875,126 @@
   "previsao": {
     "fonte": "Epagri/Ciram",
     "modelo": null,
-    "abrangencia": null,
-    "municipio": null,
-    "codigo_municipio": null,
+    "abrangencia": "municipal",
+    "municipio": "Itajaí",
+    "codigo_municipio": "4208203",
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-12-09T14:23:07.694Z",
-    "disponibilidade": "indisponivel",
-    "dias": []
+    "coletado_em": "2026-12-09T14:32:57.148Z",
+    "disponibilidade": "disponivel",
+    "dias": [
+      {
+        "data": "2026-12-09",
+        "periodo": null,
+        "condicao": "Encoberto com chuva",
+        "descricao": "Encoberto com chuva",
+        "temperatura_min_c": 19,
+        "temperatura_max_c": 21,
+        "probabilidade_precipitacao_percentual": null,
+        "precipitacao_mm": 9.1,
+        "vento": {
+          "direcao": "NE/N",
+          "velocidade_media_kmh": 5,
+          "rajada_kmh": 36
+        },
+        "umidade": {
+          "relativa_percentual": null,
+          "minima_percentual": null,
+          "maxima_percentual": null
+        },
+        "fenomenos": []
+      },
+      {
+        "data": "2026-12-10",
+        "periodo": null,
+        "condicao": "Encoberto com chuva",
+        "descricao": "Encoberto com chuva",
+        "temperatura_min_c": 20,
+        "temperatura_max_c": 27,
+        "probabilidade_precipitacao_percentual": null,
+        "precipitacao_mm": 9.2,
+        "vento": {
+          "direcao": "WNW/N",
+          "velocidade_media_kmh": 7,
+          "rajada_kmh": 63
+        },
+        "umidade": {
+          "relativa_percentual": null,
+          "minima_percentual": null,
+          "maxima_percentual": null
+        },
+        "fenomenos": []
+      },
+      {
+        "data": "2026-12-11",
+        "periodo": null,
+        "condicao": "Encoberto com chuva",
+        "descricao": "Encoberto com chuva",
+        "temperatura_min_c": 19,
+        "temperatura_max_c": 24,
+        "probabilidade_precipitacao_percentual": null,
+        "precipitacao_mm": 9.2,
+        "vento": {
+          "direcao": "W/NNW",
+          "velocidade_media_kmh": 4,
+          "rajada_kmh": 32
+        },
+        "umidade": {
+          "relativa_percentual": null,
+          "minima_percentual": null,
+          "maxima_percentual": null
+        },
+        "fenomenos": []
+      },
+      {
+        "data": "2026-12-12",
+        "periodo": null,
+        "condicao": "Nebulosidade variável e chuva isolada",
+        "descricao": "Nebulosidade variável e chuva isolada",
+        "temperatura_min_c": 18,
+        "temperatura_max_c": 21,
+        "probabilidade_precipitacao_percentual": null,
+        "precipitacao_mm": 0.6,
+        "vento": {
+          "direcao": "S/SW",
+          "velocidade_media_kmh": 3,
+          "rajada_kmh": 8
+        },
+        "umidade": {
+          "relativa_percentual": null,
+          "minima_percentual": null,
+          "maxima_percentual": null
+        },
+        "fenomenos": []
+      },
+      {
+        "data": "2026-12-13",
+        "periodo": null,
+        "condicao": "Encoberto com chuva",
+        "descricao": "Encoberto com chuva",
+        "temperatura_min_c": 20,
+        "temperatura_max_c": 23,
+        "probabilidade_precipitacao_percentual": null,
+        "precipitacao_mm": 12.1,
+        "vento": {
+          "direcao": "WSW/N",
+          "velocidade_media_kmh": 3,
+          "rajada_kmh": 17
+        },
+        "umidade": {
+          "relativa_percentual": null,
+          "minima_percentual": null,
+          "maxima_percentual": null
+        },
+        "fenomenos": []
+      }
+    ]
   },
   "blumenau": {
     "nivel_m": 1.28,
     "medido_em": "2026-12-09T11:00:00-03:00",
-    "coletado_em": "2026-12-09T14:23:07.643Z",
+    "coletado_em": "2026-12-09T14:32:55.879Z",
     "classificacao_original": "Normalidade",
     "nivel": "normalidade",
     "tendencia": "descendo",
@@ -9905,8 +10011,8 @@
       "barragens/Barragem Ituporanga: qualidade atrasado.",
       "barragens/Barragem Taió: qualidade atrasado.",
       "barragens/Barragem José Boiteux: qualidade atrasado.",
-      "epagri: https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni: HTTP 468 ",
-      "Previsão do tempo indisponível"
+      "epagri: Produto municipal JSON oficial não identifica modelo nem timestamp de emissão; campos mantidos null.",
+      "epagri: UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC."
     ]
   },
   "fontes": {
@@ -9916,7 +10022,7 @@
       "qualidade": null,
       "atualizado_em": "2026-12-09T02:53:56-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-09T14:23:07.664Z",
+      "coletado_em": "2026-12-09T14:32:55.893Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -9925,7 +10031,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-12-09T14:23:07.664Z",
+          "coletado_em": "2026-12-09T14:32:55.893Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -9938,14 +10044,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-09T14:23:07.690Z",
+      "coletado_em": "2026-12-09T14:32:55.911Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-12-09T14:23:07.690Z",
+          "coletado_em": "2026-12-09T14:32:55.911Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -9958,7 +10064,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-09T14:23:07.691Z",
+      "coletado_em": "2026-12-09T14:32:55.912Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -9967,7 +10073,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-12-09T14:23:07.691Z",
+          "coletado_em": "2026-12-09T14:32:55.912Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -9980,7 +10086,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-09T14:23:07.692Z",
+      "coletado_em": "2026-12-09T14:32:55.913Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -9989,7 +10095,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-12-09T14:23:07.692Z",
+          "coletado_em": "2026-12-09T14:32:55.913Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10002,14 +10108,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-09T14:23:07.693Z",
+      "coletado_em": "2026-12-09T14:32:55.914Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-12-09T14:23:07.693Z",
+          "coletado_em": "2026-12-09T14:32:55.914Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10019,20 +10125,30 @@
     "epagri": {
       "nome": "Epagri/Ciram",
       "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-      "qualidade": "indisponivel",
+      "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-09T14:23:07.694Z",
-      "resultado": "falha",
-      "motivo": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni: HTTP 468 ",
-      "avisos": [],
+      "coletado_em": "2026-12-09T14:32:55.915Z",
+      "resultado": "sucesso",
+      "motivo": null,
+      "avisos": [
+        "Produto municipal JSON oficial não identifica modelo nem timestamp de emissão; campos mantidos null.",
+        "UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC."
+      ],
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-12-09T14:23:07.694Z",
-          "http_status": 468,
-          "erro": "HTTP 468 ",
-          "resposta_erro": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"/.safeline/static/favicon.png\" type=\"image/png\"><title id=\"slg-title\"></title><style>:root{--primary-color:#0067B8;--light-primary-color:#0067B8cc;--font-color:#fff;--light-font-color:#ffffff80;--success-color:#00b87c;--warning-color:#ff6666;--warning-font-color:#fff;--warning-light-font-color:#ffffff80;}</style><style>html{height:100%}body{height:100%;mar"
+          "coletado_em": "2026-12-09T14:32:55.915Z",
+          "http_status": 200,
+          "erro": null,
+          "resposta_erro": null
+        },
+        {
+          "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
+          "coletado_em": "2026-12-09T14:32:57.148Z",
+          "http_status": 200,
+          "erro": null,
+          "resposta_erro": null
         }
       ]
     }
