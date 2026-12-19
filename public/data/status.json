@@ -1,32 +1,14 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T09:23:40.360Z",
+  "atualizado_em": "2026-12-19T09:33:21.773Z",
   "nivel_jbs": {
-    "nivel": "atencao",
-    "desde": "2026-12-19T08:50:14.714000+00:00",
-    "gatilhos": [
-      {
-        "tipo": "estacao_hidrologica",
-        "origem": "DC11",
-        "severidade": "atencao",
-        "descricao": "DC11 — Rio Itajaí-Açú – Santa Regina (Volta de Cima): estado hidrológico Atenção.",
-        "atualizado_em": "2026-12-19T09:10:03.176000+00:00",
-        "stale": false,
-        "motivo": null,
-        "nome": "Rio Itajaí-Açú – Santa Regina (Volta de Cima)",
-        "nivel_observado_m": 1.88,
-        "limite_responsavel_m": 3,
-        "tendencia": "descendo",
-        "normalizacao": {
-          "leituras_abaixo": 2,
-          "necessarias": 3
-        }
-      }
-    ]
+    "nivel": "normalidade",
+    "desde": "2026-12-19T09:20:12.266000+00:00",
+    "gatilhos": []
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-12-19T09:23:40.360Z",
+    "avaliado_em": "2026-12-19T09:33:21.773Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-12-15T15:27:59-03:00",
@@ -48,8 +30,8 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 0.64,
-          "medido_em": "2026-12-19T09:11:36.362000+00:00",
+          "nivel_m": 0.66,
+          "medido_em": "2026-12-19T09:21:35.972000+00:00",
           "limites": {
             "atencao_m": 1.21,
             "alerta_m": 1.61,
@@ -57,7 +39,7 @@
           },
           "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:11:36.362000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:21:35.972000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -73,16 +55,16 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 0.26,
-          "medido_em": "2026-12-19T09:11:22.432000+00:00",
+          "nivel_m": 0.27,
+          "medido_em": "2026-12-19T09:21:22.132000+00:00",
           "limites": {
             "atencao_m": 1.6,
             "alerta_m": 2,
             "emergencia_m": 2.5
           },
-          "tendencia": "estavel"
+          "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:11:22.432000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:21:22.132000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -98,16 +80,16 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": -0.17,
-          "medido_em": "2026-12-19T09:10:09.513000+00:00",
+          "nivel_m": -0.11,
+          "medido_em": "2026-12-19T09:20:04.989000+00:00",
           "limites": {
             "atencao_m": 1.48,
             "alerta_m": 1.85,
             "emergencia_m": 2.5
           },
-          "tendencia": "descendo"
+          "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:09.513000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:04.989000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -123,8 +105,8 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 0.31,
-          "medido_em": "2026-12-19T09:11:13.632000+00:00",
+          "nivel_m": 0.33,
+          "medido_em": "2026-12-19T09:21:13.488000+00:00",
           "limites": {
             "atencao_m": 1.5,
             "alerta_m": 1.85,
@@ -132,7 +114,7 @@
           },
           "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:11:13.632000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:21:13.488000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -149,7 +131,7 @@
         "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.86,
-          "medido_em": "2026-12-19T09:11:06.588000+00:00",
+          "medido_em": "2026-12-19T09:21:06.592000+00:00",
           "limites": {
             "atencao_m": 1.6,
             "alerta_m": 2.2,
@@ -157,7 +139,7 @@
           },
           "tendencia": "estavel"
         },
-        "ultima_amostra_em": "2026-12-19T09:11:06.588000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:21:06.592000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -173,16 +155,16 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 0.11,
-          "medido_em": "2026-12-19T09:10:56.079000+00:00",
+          "nivel_m": 0.08,
+          "medido_em": "2026-12-19T09:20:56.251000+00:00",
           "limites": {
             "atencao_m": 1.5,
             "alerta_m": 1.85,
             "emergencia_m": 2.55
           },
-          "tendencia": "subindo"
+          "tendencia": "descendo"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:56.079000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:56.251000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -198,16 +180,16 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 0.34,
-          "medido_em": "2026-12-19T09:10:35.096000+00:00",
+          "nivel_m": 0.35,
+          "medido_em": "2026-12-19T09:20:35.489000+00:00",
           "limites": {
             "atencao_m": 1,
             "alerta_m": 1.4,
             "emergencia_m": 1.5
           },
-          "tendencia": "estavel"
+          "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:35.096000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:35.489000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -224,15 +206,15 @@
         "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.94,
-          "medido_em": "2026-12-19T09:10:21.148000+00:00",
+          "medido_em": "2026-12-19T09:20:21.273000+00:00",
           "limites": {
             "atencao_m": 1.7,
             "alerta_m": 2.3,
             "emergencia_m": 2.89
           },
-          "tendencia": "descendo"
+          "tendencia": "estavel"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:21.148000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:21.273000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -248,16 +230,16 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 0.32,
-          "medido_em": "2026-12-19T09:10:09.306000+00:00",
+          "nivel_m": 0.35,
+          "medido_em": "2026-12-19T09:20:04.448000+00:00",
           "limites": {
             "atencao_m": 1.22,
             "alerta_m": 1.42,
             "emergencia_m": 1.62
           },
-          "tendencia": "descendo"
+          "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:09.306000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:04.448000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -273,8 +255,8 @@
         "stale": false,
         "motivo": null,
         "ultima_valida": {
-          "nivel_m": 2.93,
-          "medido_em": "2026-12-19T09:10:13.713000+00:00",
+          "nivel_m": 2.95,
+          "medido_em": "2026-12-19T09:20:07.888000+00:00",
           "limites": {
             "atencao_m": 8,
             "alerta_m": 9,
@@ -282,7 +264,7 @@
           },
           "tendencia": "subindo"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:13.713000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:07.888000+00:00",
         "normalizacao": {
           "leituras_abaixo": 0,
           "necessarias": 3,
@@ -293,26 +275,26 @@
       "DC11": {
         "codigo": "DC11",
         "nome": "Rio Itajaí-Açú – Santa Regina (Volta de Cima)",
-        "nivel": "atencao",
-        "desde": "2026-12-19T08:50:14.714000+00:00",
+        "nivel": "normalidade",
+        "desde": "2026-12-19T09:20:12.266000+00:00",
         "stale": false,
         "motivo": null,
         "ultima_valida": {
           "nivel_m": 1.88,
-          "medido_em": "2026-12-19T09:10:03.176000+00:00",
+          "medido_em": "2026-12-19T09:20:12.266000+00:00",
           "limites": {
             "atencao_m": 3,
             "alerta_m": 4,
             "emergencia_m": 5
           },
-          "tendencia": "descendo"
+          "tendencia": "estavel"
         },
-        "ultima_amostra_em": "2026-12-19T09:10:03.176000+00:00",
+        "ultima_amostra_em": "2026-12-19T09:20:12.266000+00:00",
         "normalizacao": {
-          "leituras_abaixo": 2,
+          "leituras_abaixo": 0,
           "necessarias": 3,
-          "limite_m": 3,
-          "ultima_leitura_em": "2026-12-19T09:10:03.176000+00:00"
+          "limite_m": null,
+          "ultima_leitura_em": null
         }
       }
     }
@@ -330,7 +312,7 @@
       "nome": "Rio Itajaí-Açu - ICMBio/CEPSUL",
       "latitude": -26.90923,
       "longitude": -48.6516,
-      "nivel_m": 0.64,
+      "nivel_m": 0.66,
       "tendencia": "subindo",
       "limites": {
         "atencao_m": 1.21,
@@ -338,14 +320,9 @@
         "emergencia_m": 1.75
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:36.362000+00:00",
+      "medido_em": "2026-12-19T09:21:35.972000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:35.550000+00:00",
-          "nivel_m": 0.64,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:35.772000+00:00",
           "nivel_m": 0.66,
@@ -700,12 +677,17 @@
           "medido_em": "2026-12-19T09:11:36.362000+00:00",
           "nivel_m": 0.64,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:35.972000+00:00",
+          "nivel_m": 0.66,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:36.362000+00:00"
+          "medido_em": "2026-12-19T09:21:35.972000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -715,22 +697,17 @@
       "nome": "Rio Itajaí-Açu - Praça Celso Pereira da Silva",
       "latitude": -26.875683,
       "longitude": -48.710217,
-      "nivel_m": 0.26,
-      "tendencia": "estavel",
+      "nivel_m": 0.27,
+      "tendencia": "subindo",
       "limites": {
         "atencao_m": 1.6,
         "alerta_m": 2,
         "emergencia_m": 2.5
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:22.432000+00:00",
+      "medido_em": "2026-12-19T09:21:22.132000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:21.817000+00:00",
-          "nivel_m": 0.28,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:21.854000+00:00",
           "nivel_m": 0.27,
@@ -1085,12 +1062,17 @@
           "medido_em": "2026-12-19T09:11:22.432000+00:00",
           "nivel_m": 0.26,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:22.132000+00:00",
+          "nivel_m": 0.27,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:22.432000+00:00"
+          "medido_em": "2026-12-19T09:21:22.132000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -1100,15 +1082,15 @@
       "nome": "Rio Itajaí-Mirim (canal retificado) - Captação SEMASA",
       "latitude": -26.91182,
       "longitude": -48.71922,
-      "nivel_m": -0.17,
-      "tendencia": "descendo",
+      "nivel_m": -0.11,
+      "tendencia": "subindo",
       "limites": {
         "atencao_m": 1.48,
         "alerta_m": 1.85,
         "emergencia_m": 2.5
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:09.513000+00:00",
+      "medido_em": "2026-12-19T09:20:04.989000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
         {
@@ -1470,12 +1452,17 @@
           "medido_em": "2026-12-19T09:10:09.513000+00:00",
           "nivel_m": -0.17,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:04.989000+00:00",
+          "nivel_m": -0.11,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.513000+00:00"
+          "medido_em": "2026-12-19T09:20:04.989000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -1485,7 +1472,7 @@
       "nome": "Rio Itajaí-Mirim (canal retificado e curso antigo) - Vitalmar Pescados",
       "latitude": -26.8941,
       "longitude": -48.68838,
-      "nivel_m": 0.31,
+      "nivel_m": 0.33,
       "tendencia": "subindo",
       "limites": {
         "atencao_m": 1.5,
@@ -1493,14 +1480,9 @@
         "emergencia_m": 2.25
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:13.632000+00:00",
+      "medido_em": "2026-12-19T09:21:13.488000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:13.154000+00:00",
-          "nivel_m": 0.29,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:13.132000+00:00",
           "nivel_m": 0.3,
@@ -1855,12 +1837,17 @@
           "medido_em": "2026-12-19T09:11:13.632000+00:00",
           "nivel_m": 0.31,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:13.488000+00:00",
+          "nivel_m": 0.33,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:13.632000+00:00"
+          "medido_em": "2026-12-19T09:21:13.488000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -1878,14 +1865,9 @@
         "emergencia_m": 3
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:06.588000+00:00",
+      "medido_em": "2026-12-19T09:21:06.592000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:06.322000+00:00",
-          "nivel_m": 0.86,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:06.354000+00:00",
           "nivel_m": 0.86,
@@ -2240,12 +2222,17 @@
           "medido_em": "2026-12-19T09:11:06.588000+00:00",
           "nivel_m": 0.86,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:06.592000+00:00",
+          "nivel_m": 0.86,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:06.588000+00:00"
+          "medido_em": "2026-12-19T09:21:06.592000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -2255,22 +2242,17 @@
       "nome": "Rio Itajaí-Mirim (curso antigo) - Itamirim Clube de Campo",
       "latitude": -26.92442,
       "longitude": -48.68576,
-      "nivel_m": 0.11,
-      "tendencia": "subindo",
+      "nivel_m": 0.08,
+      "tendencia": "descendo",
       "limites": {
         "atencao_m": 1.5,
         "alerta_m": 1.85,
         "emergencia_m": 2.55
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:56.079000+00:00",
+      "medido_em": "2026-12-19T09:20:56.251000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:55.949000+00:00",
-          "nivel_m": 0.1,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:55.866000+00:00",
           "nivel_m": 0.11,
@@ -2625,12 +2607,17 @@
           "medido_em": "2026-12-19T09:10:56.079000+00:00",
           "nivel_m": 0.11,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:56.251000+00:00",
+          "nivel_m": 0.08,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:56.079000+00:00"
+          "medido_em": "2026-12-19T09:20:56.251000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -2640,22 +2627,17 @@
       "nome": "Ribeirão da Murta - Portal",
       "latitude": -26.892699,
       "longitude": -48.735573,
-      "nivel_m": 0.34,
-      "tendencia": "estavel",
+      "nivel_m": 0.35,
+      "tendencia": "subindo",
       "limites": {
         "atencao_m": 1,
         "alerta_m": 1.4,
         "emergencia_m": 1.5
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:35.096000+00:00",
+      "medido_em": "2026-12-19T09:20:35.489000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:35.288000+00:00",
-          "nivel_m": 0.36,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:35.051000+00:00",
           "nivel_m": 0.35,
@@ -3010,12 +2992,17 @@
           "medido_em": "2026-12-19T09:10:35.096000+00:00",
           "nivel_m": 0.34,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:35.489000+00:00",
+          "nivel_m": 0.35,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:35.096000+00:00"
+          "medido_em": "2026-12-19T09:20:35.489000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -3026,14 +3013,14 @@
       "latitude": -26.979694,
       "longitude": -48.711948,
       "nivel_m": 0.94,
-      "tendencia": "descendo",
+      "tendencia": "estavel",
       "limites": {
         "atencao_m": 1.7,
         "alerta_m": 2.3,
         "emergencia_m": 2.89
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:21.148000+00:00",
+      "medido_em": "2026-12-19T09:20:21.273000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
         {
@@ -3395,12 +3382,17 @@
           "medido_em": "2026-12-19T09:10:21.148000+00:00",
           "nivel_m": 0.94,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:21.273000+00:00",
+          "nivel_m": 0.94,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:21.148000+00:00"
+          "medido_em": "2026-12-19T09:20:21.273000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -3410,15 +3402,15 @@
       "nome": "Ribeirão da Murta - Ponte da Rua Lidia Puel Peixer",
       "latitude": -26.879777,
       "longitude": -48.700308,
-      "nivel_m": 0.32,
-      "tendencia": "descendo",
+      "nivel_m": 0.35,
+      "tendencia": "subindo",
       "limites": {
         "atencao_m": 1.22,
         "alerta_m": 1.42,
         "emergencia_m": 1.62
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:09.306000+00:00",
+      "medido_em": "2026-12-19T09:20:04.448000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
         {
@@ -3780,12 +3772,17 @@
           "medido_em": "2026-12-19T09:10:09.306000+00:00",
           "nivel_m": 0.32,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:04.448000+00:00",
+          "nivel_m": 0.35,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.306000+00:00"
+          "medido_em": "2026-12-19T09:20:04.448000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -3795,7 +3792,7 @@
       "nome": "Rio Itajaí-Mirim – Bairro Limoeiro",
       "latitude": -27.03353,
       "longitude": -48.861419,
-      "nivel_m": 2.93,
+      "nivel_m": 2.95,
       "tendencia": "subindo",
       "limites": {
         "atencao_m": 8,
@@ -3803,14 +3800,9 @@
         "emergencia_m": 10
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:13.713000+00:00",
+      "medido_em": "2026-12-19T09:20:07.888000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:02.673000+00:00",
-          "nivel_m": 3,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:11.973000+00:00",
           "nivel_m": 3,
@@ -4165,12 +4157,17 @@
           "medido_em": "2026-12-19T09:10:13.713000+00:00",
           "nivel_m": 2.93,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:07.888000+00:00",
+          "nivel_m": 2.95,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:13.713000+00:00"
+          "medido_em": "2026-12-19T09:20:07.888000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -4181,26 +4178,16 @@
       "latitude": -26.879641,
       "longitude": -48.761549,
       "nivel_m": 1.88,
-      "tendencia": "descendo",
+      "tendencia": "estavel",
       "limites": {
         "atencao_m": 3,
         "alerta_m": 4,
         "emergencia_m": 5
       },
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:03.176000+00:00",
+      "medido_em": "2026-12-19T09:20:12.266000+00:00",
       "atualizacao_esperada_segundos": 600,
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:10:13.508000+00:00",
-          "nivel_m": 1.89,
-          "qualidade": null
-        },
-        {
-          "medido_em": "2026-12-18T21:20:07.317000+00:00",
-          "nivel_m": 1.91,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:15.888000+00:00",
           "nivel_m": 1.87,
@@ -4555,12 +4542,17 @@
           "medido_em": "2026-12-19T09:10:03.176000+00:00",
           "nivel_m": 1.88,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:12.266000+00:00",
+          "nivel_m": 1.88,
+          "qualidade": null
         }
       ],
       "qualidade_fonte": {
         "nivel_rio_m": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:03.176000+00:00"
+          "medido_em": "2026-12-19T09:20:12.266000+00:00"
         }
       },
       "situacao_fonte": "monitoramento"
@@ -4580,36 +4572,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:50.931000+00:00",
+      "medido_em": "2026-12-19T09:20:58.056000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:50.931000+00:00"
+          "medido_em": "2026-12-19T09:20:58.056000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:50.931000+00:00"
+          "medido_em": "2026-12-19T09:20:58.056000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:50.931000+00:00"
+          "medido_em": "2026-12-19T09:20:58.056000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:50.931000+00:00"
+          "medido_em": "2026-12-19T09:20:58.056000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:50.931000+00:00"
+          "medido_em": "2026-12-19T09:20:58.056000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:40.461000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:46.956000+00:00",
           "chuva_mm": 0,
@@ -4964,6 +4951,11 @@
           "medido_em": "2026-12-19T09:10:50.931000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:58.056000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -4980,36 +4972,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:36.362000+00:00",
+      "medido_em": "2026-12-19T09:21:35.972000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:36.362000+00:00"
+          "medido_em": "2026-12-19T09:21:35.972000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:36.362000+00:00"
+          "medido_em": "2026-12-19T09:21:35.972000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:36.362000+00:00"
+          "medido_em": "2026-12-19T09:21:35.972000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:36.362000+00:00"
+          "medido_em": "2026-12-19T09:21:35.972000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:36.362000+00:00"
+          "medido_em": "2026-12-19T09:21:35.972000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:35.550000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:35.772000+00:00",
           "chuva_mm": 0,
@@ -5364,6 +5351,11 @@
           "medido_em": "2026-12-19T09:11:36.362000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:35.972000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -5380,36 +5372,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:22.432000+00:00",
+      "medido_em": "2026-12-19T09:21:22.132000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:22.432000+00:00"
+          "medido_em": "2026-12-19T09:21:22.132000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:22.432000+00:00"
+          "medido_em": "2026-12-19T09:21:22.132000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:22.432000+00:00"
+          "medido_em": "2026-12-19T09:21:22.132000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:22.432000+00:00"
+          "medido_em": "2026-12-19T09:21:22.132000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:22.432000+00:00"
+          "medido_em": "2026-12-19T09:21:22.132000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:21.817000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:21.854000+00:00",
           "chuva_mm": 0,
@@ -5764,6 +5751,11 @@
           "medido_em": "2026-12-19T09:11:22.432000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:22.132000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -5780,28 +5772,28 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:09.513000+00:00",
+      "medido_em": "2026-12-19T09:20:04.989000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.513000+00:00"
+          "medido_em": "2026-12-19T09:20:04.989000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.513000+00:00"
+          "medido_em": "2026-12-19T09:20:04.989000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.513000+00:00"
+          "medido_em": "2026-12-19T09:20:04.989000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.513000+00:00"
+          "medido_em": "2026-12-19T09:20:04.989000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.513000+00:00"
+          "medido_em": "2026-12-19T09:20:04.989000+00:00"
         }
       },
       "serie_12h": [
@@ -6164,6 +6156,11 @@
           "medido_em": "2026-12-19T09:10:09.513000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:04.989000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -6180,36 +6177,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:13.632000+00:00",
+      "medido_em": "2026-12-19T09:21:13.488000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:13.632000+00:00"
+          "medido_em": "2026-12-19T09:21:13.488000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:13.632000+00:00"
+          "medido_em": "2026-12-19T09:21:13.488000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:13.632000+00:00"
+          "medido_em": "2026-12-19T09:21:13.488000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:13.632000+00:00"
+          "medido_em": "2026-12-19T09:21:13.488000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:13.632000+00:00"
+          "medido_em": "2026-12-19T09:21:13.488000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:13.154000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:13.132000+00:00",
           "chuva_mm": 0,
@@ -6564,6 +6556,11 @@
           "medido_em": "2026-12-19T09:11:13.632000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:13.488000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -6580,36 +6577,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:11:06.588000+00:00",
+      "medido_em": "2026-12-19T09:21:06.592000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:06.588000+00:00"
+          "medido_em": "2026-12-19T09:21:06.592000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:06.588000+00:00"
+          "medido_em": "2026-12-19T09:21:06.592000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:06.588000+00:00"
+          "medido_em": "2026-12-19T09:21:06.592000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:06.588000+00:00"
+          "medido_em": "2026-12-19T09:21:06.592000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:11:06.588000+00:00"
+          "medido_em": "2026-12-19T09:21:06.592000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:21:06.322000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:31:06.354000+00:00",
           "chuva_mm": 0,
@@ -6964,6 +6956,11 @@
           "medido_em": "2026-12-19T09:11:06.588000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:21:06.592000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -6980,36 +6977,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:56.079000+00:00",
+      "medido_em": "2026-12-19T09:20:56.251000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:56.079000+00:00"
+          "medido_em": "2026-12-19T09:20:56.251000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:56.079000+00:00"
+          "medido_em": "2026-12-19T09:20:56.251000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:56.079000+00:00"
+          "medido_em": "2026-12-19T09:20:56.251000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:56.079000+00:00"
+          "medido_em": "2026-12-19T09:20:56.251000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:56.079000+00:00"
+          "medido_em": "2026-12-19T09:20:56.251000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:55.949000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:55.866000+00:00",
           "chuva_mm": 0,
@@ -7364,6 +7356,11 @@
           "medido_em": "2026-12-19T09:10:56.079000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:56.251000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -7380,36 +7377,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:35.096000+00:00",
+      "medido_em": "2026-12-19T09:20:35.489000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:35.096000+00:00"
+          "medido_em": "2026-12-19T09:20:35.489000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:35.096000+00:00"
+          "medido_em": "2026-12-19T09:20:35.489000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:35.096000+00:00"
+          "medido_em": "2026-12-19T09:20:35.489000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:35.096000+00:00"
+          "medido_em": "2026-12-19T09:20:35.489000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:35.096000+00:00"
+          "medido_em": "2026-12-19T09:20:35.489000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:35.288000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:35.051000+00:00",
           "chuva_mm": 0,
@@ -7764,6 +7756,11 @@
           "medido_em": "2026-12-19T09:10:35.096000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:35.489000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -7780,28 +7777,28 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:21.148000+00:00",
+      "medido_em": "2026-12-19T09:20:21.273000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:21.148000+00:00"
+          "medido_em": "2026-12-19T09:20:21.273000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:21.148000+00:00"
+          "medido_em": "2026-12-19T09:20:21.273000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:21.148000+00:00"
+          "medido_em": "2026-12-19T09:20:21.273000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:21.148000+00:00"
+          "medido_em": "2026-12-19T09:20:21.273000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:21.148000+00:00"
+          "medido_em": "2026-12-19T09:20:21.273000+00:00"
         }
       },
       "serie_12h": [
@@ -8164,6 +8161,11 @@
           "medido_em": "2026-12-19T09:10:21.148000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:21.273000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -8180,28 +8182,28 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:09.306000+00:00",
+      "medido_em": "2026-12-19T09:20:04.448000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.306000+00:00"
+          "medido_em": "2026-12-19T09:20:04.448000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.306000+00:00"
+          "medido_em": "2026-12-19T09:20:04.448000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.306000+00:00"
+          "medido_em": "2026-12-19T09:20:04.448000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.306000+00:00"
+          "medido_em": "2026-12-19T09:20:04.448000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:09.306000+00:00"
+          "medido_em": "2026-12-19T09:20:04.448000+00:00"
         }
       },
       "serie_12h": [
@@ -8564,6 +8566,11 @@
           "medido_em": "2026-12-19T09:10:09.306000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:04.448000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -8580,36 +8587,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:13.713000+00:00",
+      "medido_em": "2026-12-19T09:20:07.888000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:13.713000+00:00"
+          "medido_em": "2026-12-19T09:20:07.888000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:13.713000+00:00"
+          "medido_em": "2026-12-19T09:20:07.888000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:13.713000+00:00"
+          "medido_em": "2026-12-19T09:20:07.888000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:13.713000+00:00"
+          "medido_em": "2026-12-19T09:20:07.888000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:13.713000+00:00"
+          "medido_em": "2026-12-19T09:20:07.888000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:02.673000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:11.973000+00:00",
           "chuva_mm": 0,
@@ -8964,6 +8966,11 @@
           "medido_em": "2026-12-19T09:10:13.713000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:07.888000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -8980,41 +8987,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:10:03.176000+00:00",
+      "medido_em": "2026-12-19T09:20:12.266000+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:03.176000+00:00"
+          "medido_em": "2026-12-19T09:20:12.266000+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:03.176000+00:00"
+          "medido_em": "2026-12-19T09:20:12.266000+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:03.176000+00:00"
+          "medido_em": "2026-12-19T09:20:12.266000+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:03.176000+00:00"
+          "medido_em": "2026-12-19T09:20:12.266000+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:10:03.176000+00:00"
+          "medido_em": "2026-12-19T09:20:12.266000+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:10:13.508000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
-        {
-          "medido_em": "2026-12-18T21:20:07.317000+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:15.888000+00:00",
           "chuva_mm": 0,
@@ -9369,6 +9366,11 @@
           "medido_em": "2026-12-19T09:10:03.176000+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:20:12.266000+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     },
@@ -9385,36 +9387,31 @@
       "chuva_24_h_mm": 0,
       "chuva_48_h_mm": 0,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-19T09:15:00+00:00",
+      "medido_em": "2026-12-19T09:25:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:15:00+00:00"
+          "medido_em": "2026-12-19T09:25:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:15:00+00:00"
+          "medido_em": "2026-12-19T09:25:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:15:00+00:00"
+          "medido_em": "2026-12-19T09:25:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:15:00+00:00"
+          "medido_em": "2026-12-19T09:25:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-19T09:15:00+00:00"
+          "medido_em": "2026-12-19T09:25:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-18T21:20:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-18T21:30:00+00:00",
           "chuva_mm": 0,
@@ -9739,6 +9736,11 @@
           "medido_em": "2026-12-19T09:15:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-19T09:25:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     }
@@ -9889,7 +9891,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-12-19T09:23:28.066Z",
+    "coletado_em": "2026-12-19T09:33:03.875Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -9981,7 +9983,7 @@
   "blumenau": {
     "nivel_m": null,
     "medido_em": null,
-    "coletado_em": "2026-12-19T09:23:20.351Z",
+    "coletado_em": "2026-12-19T09:33:01.759Z",
     "classificacao_original": null,
     "nivel": null,
     "tendencia": null,
@@ -10009,7 +10011,7 @@
       "qualidade": null,
       "atualizado_em": "2026-12-18T14:14:44-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-19T09:23:20.367Z",
+      "coletado_em": "2026-12-19T09:33:01.773Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10018,7 +10020,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-12-19T09:23:20.367Z",
+          "coletado_em": "2026-12-19T09:33:01.773Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10031,14 +10033,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-19T09:23:20.394Z",
+      "coletado_em": "2026-12-19T09:33:01.794Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-12-19T09:23:20.394Z",
+          "coletado_em": "2026-12-19T09:33:01.794Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10051,7 +10053,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-19T09:23:20.396Z",
+      "coletado_em": "2026-12-19T09:33:01.795Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10060,7 +10062,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-12-19T09:23:20.396Z",
+          "coletado_em": "2026-12-19T09:33:01.795Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10073,7 +10075,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-19T09:23:20.397Z",
+      "coletado_em": "2026-12-19T09:33:01.796Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10082,7 +10084,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-12-19T09:23:20.397Z",
+          "coletado_em": "2026-12-19T09:33:01.796Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10095,14 +10097,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-19T09:23:20.397Z",
+      "coletado_em": "2026-12-19T09:33:01.796Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-12-19T09:23:20.397Z",
+          "coletado_em": "2026-12-19T09:33:01.796Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10115,7 +10117,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-19T09:23:20.398Z",
+      "coletado_em": "2026-12-19T09:33:01.797Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10125,14 +10127,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-12-19T09:23:20.398Z",
+          "coletado_em": "2026-12-19T09:33:01.797Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-12-19T09:23:28.066Z",
+          "coletado_em": "2026-12-19T09:33:03.875Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
