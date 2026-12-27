@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T07:03:33.947Z",
+  "atualizado_em": "2026-12-27T07:13:12.379Z",
   "nivel_jbs": {
     "nivel": "atencao",
     "desde": "2026-12-27T06:01:35.713000+00:00",
@@ -12,7 +12,7 @@
         "descricao": "DC01 — Rio Itajaí-Açu - ICMBio/CEPSUL: estado hidrológico Atenção.",
         "atualizado_em": "2026-12-27T07:01:35.687000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "nome": "Rio Itajaí-Açu - ICMBio/CEPSUL",
         "nivel_observado_m": 1.42,
         "limite_responsavel_m": 1.21,
@@ -26,7 +26,7 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-12-27T07:03:33.947Z",
+    "avaliado_em": "2026-12-27T07:13:12.379Z",
     "situacao_oficial": {
       "nivel": "normalidade",
       "desde": "2026-12-27T02:12:27-03:00",
@@ -46,7 +46,7 @@
         "nivel": "atencao",
         "desde": "2026-12-27T06:01:35.713000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 1.42,
           "medido_em": "2026-12-27T07:01:35.687000+00:00",
@@ -71,7 +71,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-08T19:11:21.793000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.12,
           "medido_em": "2026-12-27T07:01:22.027000+00:00",
@@ -96,7 +96,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-08T19:10:04.383000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.49,
           "medido_em": "2026-12-27T07:00:08.503000+00:00",
@@ -121,7 +121,7 @@
         "nivel": "normalidade",
         "desde": "2026-12-12T09:41:13.868000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.87,
           "medido_em": "2026-12-27T07:01:13.219000+00:00",
@@ -146,7 +146,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-09T00:01:07.135000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.82,
           "medido_em": "2026-12-27T07:01:06.341000+00:00",
@@ -171,7 +171,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-08T05:10:55.956000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.53,
           "medido_em": "2026-12-27T07:00:55.978000+00:00",
@@ -196,7 +196,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-07T18:40:35.306000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.29,
           "medido_em": "2026-12-27T07:00:35.137000+00:00",
@@ -221,7 +221,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-30T10:30:21.441000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.95,
           "medido_em": "2026-12-27T07:00:21.181000+00:00",
@@ -246,7 +246,7 @@
         "nivel": "normalidade",
         "desde": "2026-12-25T08:20:10.344000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 0.82,
           "medido_em": "2026-12-27T07:00:14.103000+00:00",
@@ -271,7 +271,7 @@
         "nivel": "normalidade",
         "desde": "2026-11-08T10:20:11.022000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 2.9,
           "medido_em": "2026-12-27T07:00:01.803000+00:00",
@@ -296,7 +296,7 @@
         "nivel": "normalidade",
         "desde": "2026-12-25T08:20:10.372000+00:00",
         "stale": false,
-        "motivo": "Lacuna temporal interrompeu a sequência.",
+        "motivo": null,
         "ultima_valida": {
           "nivel_m": 2.54,
           "medido_em": "2026-12-27T07:00:07.711000+00:00",
@@ -9405,36 +9405,31 @@
       "chuva_24_h_mm": 16.764,
       "chuva_48_h_mm": 16.764,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-27T06:55:00+00:00",
+      "medido_em": "2026-12-27T07:05:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-27T06:55:00+00:00"
+          "medido_em": "2026-12-27T07:05:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-27T06:55:00+00:00"
+          "medido_em": "2026-12-27T07:05:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-27T06:55:00+00:00"
+          "medido_em": "2026-12-27T07:05:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-27T06:55:00+00:00"
+          "medido_em": "2026-12-27T07:05:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-27T06:55:00+00:00"
+          "medido_em": "2026-12-27T07:05:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-26T18:55:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-26T19:05:00+00:00",
           "chuva_mm": 0,
@@ -9749,6 +9744,11 @@
           "medido_em": "2026-12-27T06:55:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-27T07:05:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
         }
       ]
     }
@@ -9899,7 +9899,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-12-27T07:03:16.323Z",
+    "coletado_em": "2026-12-27T07:12:54.272Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -9991,7 +9991,7 @@
   "blumenau": {
     "nivel_m": null,
     "medido_em": null,
-    "coletado_em": "2026-12-27T07:03:13.933Z",
+    "coletado_em": "2026-12-27T07:12:52.365Z",
     "classificacao_original": null,
     "nivel": null,
     "tendencia": null,
@@ -10009,18 +10009,7 @@
       "barragens/Barragem Taió: qualidade atrasado.",
       "barragens/Barragem José Boiteux: qualidade atrasado.",
       "epagri: Produto municipal JSON oficial não identifica modelo nem timestamp de emissão; campos mantidos null.",
-      "epagri: UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC.",
-      "DC01: Lacuna temporal interrompeu a sequência.",
-      "DC02: Lacuna temporal interrompeu a sequência.",
-      "DC03: Lacuna temporal interrompeu a sequência.",
-      "DC04: Lacuna temporal interrompeu a sequência.",
-      "DC05: Lacuna temporal interrompeu a sequência.",
-      "DC06: Lacuna temporal interrompeu a sequência.",
-      "DC07: Lacuna temporal interrompeu a sequência.",
-      "DC08: Lacuna temporal interrompeu a sequência.",
-      "DC09: Lacuna temporal interrompeu a sequência.",
-      "DC10: Lacuna temporal interrompeu a sequência.",
-      "DC11: Lacuna temporal interrompeu a sequência."
+      "epagri: UF não informada no payload observado; município validado por nome e código oficial 4208203 de Itajaí/SC."
     ]
   },
   "fontes": {
@@ -10030,7 +10019,7 @@
       "qualidade": null,
       "atualizado_em": "2026-12-27T02:12:27-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-27T07:03:13.949Z",
+      "coletado_em": "2026-12-27T07:12:52.377Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10039,7 +10028,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-12-27T07:03:13.949Z",
+          "coletado_em": "2026-12-27T07:12:52.377Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10052,14 +10041,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-27T07:03:13.975Z",
+      "coletado_em": "2026-12-27T07:12:52.396Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-12-27T07:03:13.975Z",
+          "coletado_em": "2026-12-27T07:12:52.396Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10072,7 +10061,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-27T07:03:13.976Z",
+      "coletado_em": "2026-12-27T07:12:52.397Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10081,7 +10070,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-12-27T07:03:13.976Z",
+          "coletado_em": "2026-12-27T07:12:52.397Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10094,7 +10083,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-27T07:03:13.977Z",
+      "coletado_em": "2026-12-27T07:12:52.398Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10103,7 +10092,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-12-27T07:03:13.977Z",
+          "coletado_em": "2026-12-27T07:12:52.398Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10116,14 +10105,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-27T07:03:13.978Z",
+      "coletado_em": "2026-12-27T07:12:52.399Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-12-27T07:03:13.978Z",
+          "coletado_em": "2026-12-27T07:12:52.399Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10136,7 +10125,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-27T07:03:13.979Z",
+      "coletado_em": "2026-12-27T07:12:52.399Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10146,14 +10135,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-12-27T07:03:13.979Z",
+          "coletado_em": "2026-12-27T07:12:52.399Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-12-27T07:03:16.323Z",
+          "coletado_em": "2026-12-27T07:12:54.272Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
