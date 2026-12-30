@@ -1,33 +1,23 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T02:53:40.245Z",
+  "atualizado_em": "2026-12-30T03:03:25.291Z",
   "nivel_jbs": {
-    "nivel": "atencao",
-    "desde": "2026-12-29T17:23:13-03:00",
-    "gatilhos": [
-      {
-        "tipo": "situacao_oficial",
-        "origem": "Defesa Civil de Itajaí",
-        "severidade": "atencao",
-        "descricao": "Situação oficial da Defesa Civil de Itajaí em Atenção.",
-        "atualizado_em": "2026-12-29T21:15:31-03:00",
-        "stale": false,
-        "motivo": null
-      }
-    ]
+    "nivel": "normalidade",
+    "desde": "2026-12-30T00:01:03-03:00",
+    "gatilhos": []
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2026-12-30T02:53:40.245Z",
+    "avaliado_em": "2026-12-30T03:03:25.291Z",
     "situacao_oficial": {
-      "nivel": "atencao",
-      "desde": "2026-12-29T17:23:13-03:00",
+      "nivel": "normalidade",
+      "desde": "2026-12-30T00:01:03-03:00",
       "stale": false,
       "motivo": null,
       "ultima_valida": {
-        "flag": "Atenção",
-        "conteudo": "Nas próximas horas, o calor e a umidade podem favorecer a ocorrência de trovoadas isoladas em nossa região. Não se descarta o risco de temporais isolados, que podem provocar chuva intensa em curto período. Fiquem atentos aos Alertas. Emergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
-        "atualizado_em": "2026-12-29T21:15:31-03:00",
+        "flag": "Normalidade",
+        "conteudo": "O clima abafado favorece a ocorrência de algumas pancadas isoladas de chuva em nossa região.\r\nFiquem atentos aos Alertas. \r\nEmergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
+        "atualizado_em": "2026-12-30T00:01:03-03:00",
         "qualidade": null
       }
     },
@@ -310,9 +300,9 @@
     }
   },
   "situacao_oficial": {
-    "flag": "Atenção",
-    "conteudo": "Nas próximas horas, o calor e a umidade podem favorecer a ocorrência de trovoadas isoladas em nossa região. Não se descarta o risco de temporais isolados, que podem provocar chuva intensa em curto período. Fiquem atentos aos Alertas. Emergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
-    "atualizado_em": "2026-12-29T21:15:31-03:00",
+    "flag": "Normalidade",
+    "conteudo": "O clima abafado favorece a ocorrência de algumas pancadas isoladas de chuva em nossa região.\r\nFiquem atentos aos Alertas. \r\nEmergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
+    "atualizado_em": "2026-12-30T00:01:03-03:00",
     "qualidade": null
   },
   "alertas_oficiais": null,
@@ -9462,36 +9452,31 @@
       "chuva_24_h_mm": 0.254,
       "chuva_48_h_mm": 0.254,
       "qualidade": "atualizado",
-      "medido_em": "2026-12-30T02:45:00+00:00",
+      "medido_em": "2026-12-30T02:55:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-30T02:45:00+00:00"
+          "medido_em": "2026-12-30T02:55:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-30T02:45:00+00:00"
+          "medido_em": "2026-12-30T02:55:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-30T02:45:00+00:00"
+          "medido_em": "2026-12-30T02:55:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-30T02:45:00+00:00"
+          "medido_em": "2026-12-30T02:55:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2026-12-30T02:45:00+00:00"
+          "medido_em": "2026-12-30T02:55:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2026-12-29T14:50:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2026-12-29T15:05:00+00:00",
           "chuva_mm": 0,
@@ -9814,6 +9799,11 @@
         },
         {
           "medido_em": "2026-12-30T02:45:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
+        },
+        {
+          "medido_em": "2026-12-30T02:55:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
         }
@@ -10156,30 +10146,9 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2026-12-30T02:53:22.614Z",
+    "coletado_em": "2026-12-30T03:03:07.079Z",
     "disponibilidade": "disponivel",
     "dias": [
-      {
-        "data": "2026-12-29",
-        "periodo": null,
-        "condicao": "Encoberto com chuva",
-        "descricao": "Encoberto com chuva",
-        "temperatura_min_c": 21,
-        "temperatura_max_c": 25,
-        "probabilidade_precipitacao_percentual": null,
-        "precipitacao_mm": 3.6,
-        "vento": {
-          "direcao": "W/NNW",
-          "velocidade_media_kmh": 2,
-          "rajada_kmh": 14
-        },
-        "umidade": {
-          "relativa_percentual": null,
-          "minima_percentual": null,
-          "maxima_percentual": null
-        },
-        "fenomenos": []
-      },
       {
         "data": "2026-12-30",
         "periodo": null,
@@ -10269,7 +10238,7 @@
   "blumenau": {
     "nivel_m": null,
     "medido_em": null,
-    "coletado_em": "2026-12-30T02:53:20.231Z",
+    "coletado_em": "2026-12-30T03:03:05.277Z",
     "classificacao_original": null,
     "nivel": null,
     "tendencia": null,
@@ -10281,7 +10250,6 @@
     "estado": "parcialmente_degradado",
     "problemas": [
       "situacao_atual: Situação oficial não informa qualidade ou validade temporal.",
-      "alertas_ativo: Alerta complementar não nulo preservado; schema ainda não conhecido.",
       "rios: Séries sem qualidade explícita mantêm qualidade null; validade não inferida.",
       "chuvas: Campos de chuva ausentes ficam null; acumulados e séries não são recalculados.",
       "barragens/Barragem Ituporanga: qualidade atrasado.",
@@ -10296,9 +10264,9 @@
       "nome": "Defesa Civil de Itajaí",
       "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
       "qualidade": null,
-      "atualizado_em": "2026-12-29T21:15:31-03:00",
+      "atualizado_em": "2026-12-30T00:01:03-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-30T02:53:20.247Z",
+      "coletado_em": "2026-12-30T03:03:05.288Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10307,7 +10275,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2026-12-30T02:53:20.247Z",
+          "coletado_em": "2026-12-30T03:03:05.288Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10320,17 +10288,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-30T02:53:20.275Z",
+      "coletado_em": "2026-12-30T03:03:05.309Z",
       "resultado": "sucesso",
       "motivo": null,
-      "avisos": [
-        "Alerta complementar não nulo preservado; schema ainda não conhecido."
-      ],
-      "payload_nao_normalizado_json": "{\"id\":27,\"titulo\":\"T\",\"conteudo_html\":\"\",\"link\":null,\"inicio_em\":\"2026-12-29T17:17:00-03:00\",\"fim_em\":\"2026-12-30T04:17:00-03:00\",\"imagem\":{\"url\":\"https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/27/imagem?v=6939594d52c1\",\"mime_type\":\"image/jpeg\",\"tamanho\":62659},\"atualizado_em\":\"2026-12-29T17:18:16-03:00\"}",
+      "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2026-12-30T02:53:20.275Z",
+          "coletado_em": "2026-12-30T03:03:05.309Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10343,7 +10308,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-30T02:53:20.276Z",
+      "coletado_em": "2026-12-30T03:03:05.310Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10352,7 +10317,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2026-12-30T02:53:20.276Z",
+          "coletado_em": "2026-12-30T03:03:05.310Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10365,7 +10330,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-30T02:53:20.277Z",
+      "coletado_em": "2026-12-30T03:03:05.311Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10374,7 +10339,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2026-12-30T02:53:20.277Z",
+          "coletado_em": "2026-12-30T03:03:05.311Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10387,14 +10352,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-30T02:53:20.278Z",
+      "coletado_em": "2026-12-30T03:03:05.311Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2026-12-30T02:53:20.278Z",
+          "coletado_em": "2026-12-30T03:03:05.311Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10407,7 +10372,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2026-12-30T02:53:20.279Z",
+      "coletado_em": "2026-12-30T03:03:05.312Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10417,14 +10382,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2026-12-30T02:53:20.279Z",
+          "coletado_em": "2026-12-30T03:03:05.312Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2026-12-30T02:53:22.614Z",
+          "coletado_em": "2026-12-30T03:03:07.079Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
