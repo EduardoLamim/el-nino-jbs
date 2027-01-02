@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2027-01-02T11:13:34.727Z",
+  "atualizado_em": "2027-01-02T11:23:33.329Z",
   "nivel_jbs": {
     "nivel": "alerta",
     "desde": "2027-01-02T11:10:21.448000+00:00",
@@ -10,7 +10,7 @@
         "origem": "Defesa Civil de Itajaí",
         "severidade": "atencao",
         "descricao": "Situação oficial da Defesa Civil de Itajaí em Atenção.",
-        "atualizado_em": "2027-01-02T08:02:47-03:00",
+        "atualizado_em": "2027-01-02T08:15:54-03:00",
         "stale": false,
         "motivo": null
       },
@@ -35,7 +35,7 @@
   },
   "motor": {
     "versao": 1,
-    "avaliado_em": "2027-01-02T11:13:34.727Z",
+    "avaliado_em": "2027-01-02T11:23:33.329Z",
     "situacao_oficial": {
       "nivel": "atencao",
       "desde": "2027-01-01T23:32:47-03:00",
@@ -43,8 +43,8 @@
       "motivo": null,
       "ultima_valida": {
         "flag": "Atenção",
-        "conteudo": "Nesta sábado (02), segue as condições para trovoadas e temporais, acompanhados de raios e rajadas de vento. Não se descarta o risco de alagamentos e deslizamentos.\r\n Fiquem atentos aos Alertas. Emergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
-        "atualizado_em": "2027-01-02T08:02:47-03:00",
+        "conteudo": "Neste sábado (02), seguem as condições para ocorrência de trovoadas e temporais, acompanhados de raios e rajadas de vento. Não se descarta o risco de alagamentos e deslizamentos pontuais.\r\n\r\n Fiquem atentos aos Alertas. Emergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
+        "atualizado_em": "2027-01-02T08:15:54-03:00",
         "qualidade": null
       }
     },
@@ -328,8 +328,8 @@
   },
   "situacao_oficial": {
     "flag": "Atenção",
-    "conteudo": "Nesta sábado (02), segue as condições para trovoadas e temporais, acompanhados de raios e rajadas de vento. Não se descarta o risco de alagamentos e deslizamentos.\r\n Fiquem atentos aos Alertas. Emergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
-    "atualizado_em": "2027-01-02T08:02:47-03:00",
+    "conteudo": "Neste sábado (02), seguem as condições para ocorrência de trovoadas e temporais, acompanhados de raios e rajadas de vento. Não se descarta o risco de alagamentos e deslizamentos pontuais.\r\n\r\n Fiquem atentos aos Alertas. Emergência, ligue 199 ou 193.\r\nSala Monitoramento e Alerta/Univali",
+    "atualizado_em": "2027-01-02T08:15:54-03:00",
     "qualidade": null
   },
   "alertas_oficiais": null,
@@ -9454,36 +9454,31 @@
       "chuva_24_h_mm": 54.102,
       "chuva_48_h_mm": 54.102,
       "qualidade": "atualizado",
-      "medido_em": "2027-01-02T11:05:00+00:00",
+      "medido_em": "2027-01-02T11:15:00+00:00",
       "atualizacao_esperada_segundos": 600,
       "qualidade_fonte": {
         "chuva_10_min_mm": {
           "estado": "atual",
-          "medido_em": "2027-01-02T11:05:00+00:00"
+          "medido_em": "2027-01-02T11:15:00+00:00"
         },
         "chuva_1_h_mm": {
           "estado": "atual",
-          "medido_em": "2027-01-02T11:05:00+00:00"
+          "medido_em": "2027-01-02T11:15:00+00:00"
         },
         "chuva_12_h_mm": {
           "estado": "atual",
-          "medido_em": "2027-01-02T11:05:00+00:00"
+          "medido_em": "2027-01-02T11:15:00+00:00"
         },
         "chuva_24_h_mm": {
           "estado": "atual",
-          "medido_em": "2027-01-02T11:05:00+00:00"
+          "medido_em": "2027-01-02T11:15:00+00:00"
         },
         "chuva_48_h_mm": {
           "estado": "atual",
-          "medido_em": "2027-01-02T11:05:00+00:00"
+          "medido_em": "2027-01-02T11:15:00+00:00"
         }
       },
       "serie_12h": [
-        {
-          "medido_em": "2027-01-01T23:10:00+00:00",
-          "chuva_mm": 0,
-          "qualidade": null
-        },
         {
           "medido_em": "2027-01-01T23:20:00+00:00",
           "chuva_mm": 0,
@@ -9806,6 +9801,11 @@
         },
         {
           "medido_em": "2027-01-02T11:05:00+00:00",
+          "chuva_mm": 0,
+          "qualidade": null
+        },
+        {
+          "medido_em": "2027-01-02T11:15:00+00:00",
           "chuva_mm": 0,
           "qualidade": null
         }
@@ -10178,7 +10178,7 @@
     "uf": null,
     "regiao": null,
     "atualizado_em": null,
-    "coletado_em": "2027-01-02T11:13:16.041Z",
+    "coletado_em": "2027-01-02T11:23:15.163Z",
     "disponibilidade": "disponivel",
     "dias": [
       {
@@ -10291,7 +10291,7 @@
   "blumenau": {
     "nivel_m": null,
     "medido_em": null,
-    "coletado_em": "2027-01-02T11:13:14.713Z",
+    "coletado_em": "2027-01-02T11:23:13.315Z",
     "classificacao_original": null,
     "nivel": null,
     "tendencia": null,
@@ -10317,9 +10317,9 @@
       "nome": "Defesa Civil de Itajaí",
       "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
       "qualidade": null,
-      "atualizado_em": "2027-01-02T08:02:47-03:00",
+      "atualizado_em": "2027-01-02T08:15:54-03:00",
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2027-01-02T11:13:14.732Z",
+      "coletado_em": "2027-01-02T11:23:13.329Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10328,7 +10328,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/situacao-atual",
-          "coletado_em": "2027-01-02T11:13:14.732Z",
+          "coletado_em": "2027-01-02T11:23:13.329Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10341,14 +10341,14 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2027-01-02T11:13:14.759Z",
+      "coletado_em": "2027-01-02T11:23:13.356Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/api/v1/alertas/ativo",
-          "coletado_em": "2027-01-02T11:13:14.759Z",
+          "coletado_em": "2027-01-02T11:23:13.356Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10361,7 +10361,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2027-01-02T11:13:14.760Z",
+      "coletado_em": "2027-01-02T11:23:13.357Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10370,7 +10370,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/rios?municipio_id=1",
-          "coletado_em": "2027-01-02T11:13:14.760Z",
+          "coletado_em": "2027-01-02T11:23:13.357Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10383,7 +10383,7 @@
       "qualidade": "atualizado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2027-01-02T11:13:14.761Z",
+      "coletado_em": "2027-01-02T11:23:13.358Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10392,7 +10392,7 @@
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/chuvas?municipio_id=1",
-          "coletado_em": "2027-01-02T11:13:14.761Z",
+          "coletado_em": "2027-01-02T11:23:13.358Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10405,14 +10405,14 @@
       "qualidade": "atrasado",
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2027-01-02T11:13:14.762Z",
+      "coletado_em": "2027-01-02T11:23:13.359Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [],
       "requisicoes": [
         {
           "url": "https://monitoramento.defesacivil.itajai.sc.gov.br/monitoramento/barragens?municipio_id=1",
-          "coletado_em": "2027-01-02T11:13:14.762Z",
+          "coletado_em": "2027-01-02T11:23:13.359Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
@@ -10425,7 +10425,7 @@
       "qualidade": null,
       "atualizado_em": null,
       "atualizacao_esperada_segundos": null,
-      "coletado_em": "2027-01-02T11:13:14.764Z",
+      "coletado_em": "2027-01-02T11:23:13.360Z",
       "resultado": "sucesso",
       "motivo": null,
       "avisos": [
@@ -10435,14 +10435,14 @@
       "requisicoes": [
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/muni",
-          "coletado_em": "2027-01-02T11:13:14.764Z",
+          "coletado_em": "2027-01-02T11:23:13.360Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
         },
         {
           "url": "https://ciram.epagri.sc.gov.br/api/prevmuni-server/resources/listaJson/prevMuniDia?cdCidade=4208203",
-          "coletado_em": "2027-01-02T11:13:16.041Z",
+          "coletado_em": "2027-01-02T11:23:15.163Z",
           "http_status": 200,
           "erro": null,
           "resposta_erro": null
